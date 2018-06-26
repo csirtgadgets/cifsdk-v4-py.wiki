@@ -1,6 +1,8 @@
 # CIF Software Development Kit for Python
 The CIF  Software Development Kit (SDK) for Python contains library code and examples designed to enable developers to build applications using CIF.
 
+Check out the [REST-API](https://github.com/csirtgadgets/verbose-robot/wiki/REST-API) doc if you're building against the API.
+
 # Installation
 ```bash
 $ sudo apt-get install -y python-dev python-pip
@@ -14,6 +16,7 @@ These plugins are minimal and run out of the box
 
   ```bash
   $ export CIF_TOKEN=1234
+  $ export CIF_REMOTE=http://localhost:5000
   $ cif -q example.com
   $ cif -q example.com --format csv
   $ cif -q example.com --format table
