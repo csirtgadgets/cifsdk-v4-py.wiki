@@ -27,7 +27,9 @@ These plugins are minimal and run out of the box
   ```
    
 ## API
-Check out the [REST-API](https://github.com/csirtgadgets/verbose-robot/wiki/REST-API) doc if you're building against the API.
+The REST API doc is now available via your local CIF instance using [Swagger](https://swagger.io/). Simply navigate to http://localhost:5000 using your browser to begin.
+
+![](https://user-images.githubusercontent.com/474878/41933210-388c8998-7951-11e8-8f4b-c27dd3857ffe.png)
 
 ### Search
   ```python
