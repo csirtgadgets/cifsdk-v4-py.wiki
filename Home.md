@@ -1,7 +1,10 @@
 # CIF Software Development Kit for Python
 The CIF  Software Development Kit (SDK) for Python contains library code and examples designed to enable developers to build applications using CIF.
 
-Check out the [REST-API](https://github.com/csirtgadgets/verbose-robot/wiki/REST-API) doc if you're building against the API.
+# Supporting the Project
+Getting value from the project? Is it saving you time and money? Take out a small subscription to keep it going!
+
+[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_subscribeCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=DHC7MCB94KCGQ)
 
 # Installation
 ```bash
@@ -24,6 +27,8 @@ These plugins are minimal and run out of the box
   ```
    
 ## API
+Check out the [REST-API](https://github.com/csirtgadgets/verbose-robot/wiki/REST-API) doc if you're building against the API.
+
 ### Search
   ```python
   import logging
