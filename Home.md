@@ -1,6 +1,19 @@
 # CIF Software Development Kit for Python
 The CIF  Software Development Kit (SDK) for Python contains library code and examples designed to enable developers to build applications using CIF.
 
+```python
+from pprint import pprint
+from cifsdk import search, submit, ping
+
+if not ping():
+    print("Server Unavailable...")
+
+for i in search({'indicator': 'example.com'}):
+    pprint(i)
+
+rv = submit({'indicator': 'example.com', 'tags': 'phishing', 'group': 'everyone'})
+```
+
 # Supporting the Project
 Getting value from the project? Is it saving you time and money? Take out a small subscription to keep it going!
 
