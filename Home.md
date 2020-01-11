@@ -67,18 +67,20 @@ The REST API doc is now available via your local CIF instance using [Swagger](ht
   pprint(ret)
   ```
 
-### Submit
+### Create
    ```python
    import logging
+   import json
    from cifsdk.client.http import HTTP as Client
 
    data = '{"indicator":"example4.com","tlp":"amber","confidence":"4","tags":"malware","provider":"example.com","group":"everyone"}'
+   data = json.loads(data)
 
    cli = Client(token='1234',
                remote='https://localhost',
                verify_ssl=False)
 
-   ret = cli.submit(data)
+   ret = cli.indicators_create(data)
    print("submission id: {0}".format(ret))
    ```
 
